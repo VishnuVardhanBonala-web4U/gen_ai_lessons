@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+
+# python
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+
+# local databases (later phases)
+chroma_data/
+rag_db/
+lc_db/
+*.sqlite3
+
+# chat history files from lessons
+chat_history.json
+
+# editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
